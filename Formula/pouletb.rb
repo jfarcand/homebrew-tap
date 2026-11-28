@@ -5,19 +5,19 @@ class Pouletb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jfarcand/pouletb/releases/download/v0.2.1/pouletb-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "36ba7484edea26406644abb112b8ff3f36e12c3af4638dfca466687e97077c0b"
+      url "https://github.com/jfarcand/pouletb/releases/download/v0.3.0/pouletb-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "69d9bce67f98ceed2be339eae9402856f50ffa2e34ff10006a55eceedb8cbab4"
     end
     on_intel do
-      url "https://github.com/jfarcand/pouletb/releases/download/v0.2.1/pouletb-v0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "779dfd9f565eb3c3cd3c8ab698c75966e87d18f8d710b44226215b01670f7ce7"
+      url "https://github.com/jfarcand/pouletb/releases/download/v0.3.0/pouletb-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "06e4b80542f97f8445d4d5663d24638d7c8f178d941010c16d3a49dfe1c54cd9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jfarcand/pouletb/releases/download/v0.2.1/pouletb-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fd68725897a040bf174fbfd5c923943d8586dd0b8f8632acb6c8a4a734f1d14c"
+      url "https://github.com/jfarcand/pouletb/releases/download/v0.3.0/pouletb-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f81f70d17802842f25cb6a9e4d75373f50d814b2d8e20d570d7f4e58ce5d0f5a"
     end
   end
 
