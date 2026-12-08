@@ -1,8 +1,8 @@
 class MirroirMcp < Formula
   desc "MCP server for controlling iPhone and any macOS window"
   homepage "https://github.com/jfarcand/mirroir-mcp"
-  url "https://github.com/jfarcand/mirroir-mcp/archive/refs/tags/v0.54.0.tar.gz"
-  sha256 "5dab53f23689889ab9e958598093013538508c68aa24877046d5007e79c23472"
+  url "https://github.com/jfarcand/mirroir-mcp/archive/refs/tags/v0.55.0.tar.gz"
+  sha256 "01dd0b8f3469f9a720b92551e23679f2f1ef91b21f2fa01305e8d74160b0baf4"
   license "Apache-2.0"
 
   depends_on :macos
