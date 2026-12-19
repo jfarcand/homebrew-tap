@@ -5,11 +5,12 @@ class MirroirMcp < Formula
   sha256 "08e21a8da05c675e86acfd3c0867020a28a93e3fb7c8d55a4efbad89116c9af8"
   license "Apache-2.0"
 
+  depends_on "rust" => :build
   depends_on :macos
   depends_on xcode: ["15.0", :build]
 
   def install
-    system "swift", "build", "-c", "release", "--disable-sandbox"
+    system "bash", "scripts/build.sh", "-c", "release", "--disable-sandbox"
     bin.install ".build/release/mirroir-mcp"
     bin.install_symlink "mirroir-mcp" => "mirroir"
   end
